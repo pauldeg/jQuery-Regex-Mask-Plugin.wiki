@@ -4,6 +4,6 @@ This plugin provides ability to filter out keyboard inputs based on a custom reg
 
 **Sample usage:**
 
-    `$(function() {`
-        `$( "#accountNumber" ).regexmask("^[0-9]");`
-    `});`
+    $(function() {
+        $( "#accountNumber" ).regexmask("^[0-9]");
+    });
